@@ -247,5 +247,66 @@ shasum -a 256 -c Ledge-0.1.23.dmg.sha256
 </description>
             <enclosure url="https://github.com/Snowyyyyyy1/Ledge-releases/releases/download/v0.1.23/Ledge-0.1.23.dmg" length="4911548" type="application/octet-stream" sparkle:edSignature="UPuRbtPL7lCCp1rZYBwyA5w6cLlJVoWaGDIMSOC2xF1FGRbeHYP+D37uDYKWLu99RY0MZ45E/x0VaQPlFmmCAw==" />
         </item>
+        <item>
+            <title>0.1.33</title>
+            <pubDate>Fri, 27 Nov 2026 09:32:53 +0000</pubDate>
+            <sparkle:version>1</sparkle:version>
+            <sparkle:shortVersionString>0.1.33</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown">## macOS
+
+- 菜单栏弹窗、设置页、边缘指示条、图钉标签、镜像固定的悬浮窗和吸附预览重新打磨了动效和外观。展开快、收起稳，按钮在松手时才触发。开启「减弱动态效果」或「降低透明度」后，这些动效和毛玻璃会跟着收敛。
+- 图钉标签的伸缩、边缘图标的悬停放大和按下缩放，之前会直接跳到终点，现在有完整的过渡动画。
+- 镜像固定的悬浮窗新增控制栏：可以叫回或关闭，双击展开窗口。
+- 「应用」页可以搜索；停止管理一个应用后，可以撤销。
+- 关于页可以拷贝诊断摘要。系统的跨进程透明度接口不生效时，Ledge 会自动改用几何移出的方式收纳窗口，并在这里注明。
+- 指示条的颜色改用 OKLCH 计算，取自应用图标的颜色在深色和浅色背景下都更稳定。
+- 修复：点击 Dock 或通知中心时，Ledge 有时会认错它们的进程。
+- 修复：拖动一个未管理的窗口时，同一应用里其它被管理的窗口也会亮起吸附预览，松手后却不会吸附。
+- 修复：显示器参数变化时，只有需要调整位置的收纳窗口才会重新安放，不再全部挪动一遍。
+- 修复：救援记录的去重改为以磁盘上的记录为准；读写记录出错时，不再按"没有记录"处理。
+
+## Windows
+
+- 切换深色或浅色模式后，指示条立刻跟上，不再每帧轮询系统设置。
+- 修复：唤回宽限期内先固定、再取消固定，窗口会回到错误的阶段。
+- 修复：收起窗口时，可能按错误的显示器计算位置。
+- 修复：拖动窗口时的移动预览，在松手后可能多停留一段时间。
+- 设置页里指向"快捷键"页的提示改为指向"系统"页，与新版设置页一致。
+
+## 验证边界
+
+- macOS 单元测试、本地化与日志检查、headless 流程测试在本机全部通过。改动后的 Debug 版在维护者的 Mac 上运行过，没有逐项人工验收。
+- 动效修复靠探针确认：改前视图 layer 上没有动画，改后有。
+- Windows 改动只做了源码契约测试和设置页测试，没有在真实 Windows 上运行过。
+
+## 安装
+
+下载 `Ledge-0.1.33.dmg`,双击打开,把 Ledge 拖到「应用程序」。
+
+首次双击会被 Gatekeeper 拦下(这个包没有 Apple Developer ID 签名,需付费会员)。
+到「**系统设置 → 隐私与安全性**」底部「安全性」一栏,点"已阻止 Ledge"旁的
+「**仍要打开**」,确认并验证密码即可;只需这一次,以后正常双击。
+(macOS 15 起系统已移除"右键 →打开"的老办法,菜单里没有那一项。)
+
+首次启动会请求**辅助功能**权限 —— 移动别的 App 的窗口必须要它。授权后自动就绪,
+不需要重启;**这项授权在之后的版本更新中保持有效**,不用每次重新授权。
+
+需要 macOS 15 或更新版本。
+
+装到「应用程序」之后,以后的版本会**在应用内自动下载并安装**,不用再走这一遍。
+更新频率在设置里改。
+
+## 校验
+
+```
+shasum -a 256 -c Ledge-0.1.33.dmg.sha256
+```
+
+更多说明(权限一览、隐私、卸载、窗口找回):见[仓库首页](../../../)。
+</description>
+            <enclosure url="https://github.com/Snowyyyyyy1/Ledge-releases/releases/download/v0.1.33/Ledge-0.1.33.dmg" length="4064473" type="application/octet-stream" sparkle:edSignature="D+dRdmjDQrQHGGdOMA6Y8maUxxT69ZHNTduk6W4Rhei4v4SH627YLgczwHX/q77SfzKshMA+cgpjGPIQTyI+Dg==" />
+        </item>
     </channel>
 </rss>
