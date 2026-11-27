@@ -5,13 +5,13 @@
     <description>Ledge releases</description>
     <language>en</language>
     <item>
-      <title>Version 0.1.32</title>
-      <sparkle:version>0.1.32</sparkle:version>
+      <title>Version 0.1.33</title>
+      <sparkle:version>0.1.33</sparkle:version>
       <sparkle:os>windows-x64</sparkle:os>
       <sparkle:minimumSystemVersion>10.0</sparkle:minimumSystemVersion>
       <sparkle:installerArguments>/S</sparkle:installerArguments>
-      <pubDate>Wed, 25 Nov 2026 13:04:08 GMT</pubDate>
-      <enclosure url="https://github.com/Snowyyyyyy1/Ledge-releases/releases/download/v0.1.32/LedgeSetup-0.1.32-x64.exe" sparkle:edSignature="t3JkL2xT/kQaJb53B1XwkD5Csc13li5+3rWfgHjNV3z2sjH2y84dmJ1CW1VXh6AiGdXp2pSRvrJCwQEVEzdUBg==" length="71267984" type="application/octet-stream" />
+      <pubDate>Fri, 27 Nov 2026 09:32:34 GMT</pubDate>
+      <enclosure url="https://github.com/Snowyyyyyy1/Ledge-releases/releases/download/v0.1.33/LedgeSetup-0.1.33-x64.exe" sparkle:edSignature="w2XlIEvl5sXrTEktMCFl/Sp0kEhbmWPD9Q+JGqoZK5EFI10tsYJNePDx/AIwiNjQrcgWje+Vc9WfLin4ICXXAQ==" length="71270416" type="application/octet-stream" />
     </item>
   </channel>
 </rss>
